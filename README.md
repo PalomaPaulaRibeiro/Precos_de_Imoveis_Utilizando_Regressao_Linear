@@ -47,5 +47,3 @@ Este projeto tem como objetivo **estimar o preço de imóveis** utilizando técn
 
 ---
 
-🔗 Projeto no GitHub: [github.com/PalomaPaulaRibeiro/Precos_de_Imoveis_Utilizando_Regressao_Linear](https://github.com/PalomaPaulaRibeiro/Precos_de_Imoveis_Utilizando_Regressao_Linear)
-
